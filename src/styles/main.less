@@ -1,0 +1,88 @@
+// Variáveis
+@primary-color: #2ecc71;
+@secondary-color: #27ae60;
+@bg-color: #f4f4f4;
+@text-color: #333;
+@font-title: 'Pacifico', cursive;
+@font-body: 'Roboto', sans-serif;
+
+body {
+  background-color: @bg-color;
+  font-family: @font-body;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+main {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+
+  h1 {
+    font-family: @font-title;
+    color: @primary-color;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .input-group {
+    margin-bottom: 1.5rem;
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      box-sizing: border-box; // Garante que o padding não estoure a largura
+    }
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    background-color: @primary-color;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+
+    &:hover {
+      background-color: @secondary-color;
+    }
+  }
+
+  .resultado {
+    margin-top: 2rem;
+    text-align: center;
+    padding: 1rem;
+    background-color: #e8f5e9;
+    border-radius: 4px;
+
+    p {
+      margin: 0;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    #resultado-valor {
+      display: block;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: @secondary-color;
+    }
+  }
+}
